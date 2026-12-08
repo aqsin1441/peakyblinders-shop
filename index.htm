@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peaky Blinders Official Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lato:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="bg-white text-neutral-900 font-sans antialiased">
+    <div id="announcement-bar" class="bg-[#8f1c1e] text-white">
+        <div
+            class="mx-auto flex max-w-6xl items-center justify-center gap-2 px-4 py-2 text-center text-[13px] leading-[1.35]">
+            <span aria-hidden="true">&#127873;</span>
+            <p>
+                Last Christmas post: 20th December. <a href="#delivery" class="underline hover:opacity-80">Details</a>
+            </p>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-40 bg-black text-white">
+        <div id="header-inner"
+            class="mx-auto grid min-h-16 max-w-6xl grid-cols-[1fr_auto_1fr] items-center px-3.5 transition-all duration-300 md:flex md:min-h-20 md:justify-between md:gap-6 md:px-6 md:py-2.5">
+            <div class="flex items-center justify-self-start md:hidden">
+                <button id="menu-btn" type="button"
+                    class="inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="justify-self-center md:flex md:flex-1 md:items-center md:gap-7 lg:gap-9">
+                <a href="#" class="block shrink-0">
+                    <img id="site-logo" src="./img/logo.webp" alt="Peaky Blinders Official Store"
+                        class="h-10 w-auto object-contain transition-all duration-300 md:h-12">
+                </a>
+
+                <nav
+                    class="hidden md:flex md:flex-wrap md:items-center md:gap-x-5 md:gap-y-2.5 lg:gap-x-6 font-menu text-[13px] font-bold uppercase tracking-wide">
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Men</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Women</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">T-Shirts</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Sweatshirts &amp;
+                        Hoodies</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Oversized</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Accessories</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Gift Guide</a>
+                </nav>
+            </div>
+
+            <div class="flex shrink-0 items-center gap-1.5 justify-self-end sm:gap-2.5 md:gap-3">
+                <button id="wishlist-btn" type="button"
+                    class="relative inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19.5 12.572 12 20l-7.5-7.428A5 5 0 1 1 12 6.006a5 5 0 1 1 7.5 6.572" />
+                    </svg>
+                    <span id="wishlist-count"
+                        class="hidden absolute -top-0.5 -right-0.5 min-w-4 h-4 rounded-full bg-[#8f1c1e] px-1 text-[10px] font-bold leading-4 text-white text-center">0</span>
+                </button>
+
+                <button id="search-btn" type="button"
+                    class="inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="7.5" />
+                        <path d="m20 20-3.8-3.8" />
+                    </svg>
+                </button>
+
+                <button id="cart-btn" type="button"
+                    class="relative inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 8h14l1 12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1L5 8Z" />
+                        <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" />
+                    </svg>
+                    <span id="cart-count"
+                        class="hidden absolute -top-0.5 -right-0.5 min-w-4 h-4 rounded-full bg-[#8f1c1e] px-1 text-[10px] font-bold leading-4 text-white text-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="menu-backdrop"
+        class="fixed inset-0 z-50 bg-black/40 opacity-0 pointer-events-none transition-opacity duration-300 md:hidden">
+    </div>
+
+    <aside id="mobile-menu"
+        class="fixed inset-y-0 left-0 z-50 w-[46%] min-w-[230px] max-w-[300px] -translate-x-full bg-black text-white font-menu transition-transform duration-300 ease-out md:hidden">
+        <nav class="flex flex-col gap-7 px-6 pt-12 pb-8 text-[15px] font-bold">
+            <a href="products.htm" class="hover:opacity-70">Men</a>
+            <a href="products.htm" class="hover:opacity-70">Women</a>
+            <a href="products.htm" class="hover:opacity-70">T-Shirts</a>
+            <a href="products.htm" class="hover:opacity-70">Sweatshirts &amp; Hoodies</a>
+            <a href="products.htm" class="hover:opacity-70">Oversized</a>
+            <a href="products.htm" class="hover:opacity-70">Accessories</a>
+            <a href="products.htm" class="hover:opacity-70">Gift Guide</a>
+        </nav>
+    </aside>
+
+    <main>
+        <section id="main1" class="relative h-[460px] w-full overflow-hidden sm:h-[540px] md:h-[560px] lg:h-[600px]">
+            <img src="./img/main1.webp" alt="Peaky Blinders Apparel"
+                class="absolute inset-0 h-full w-full object-cover object-center">
+            <div class="absolute inset-0 bg-black/25"></div>
+
+            <div
+                class="relative z-10 mx-auto flex h-full max-w-6xl flex-col items-center justify-end px-5 pb-10 text-center text-white sm:pb-12 md:px-6 md:pb-20 lg:pb-24">
+                <h1 class="mb-3 text-[26px] font-bold leading-tight sm:text-[32px] md:text-[42px] lg:text-[46px]">
+                    Peaky Blinders Apparel
+                </h1>
+                <p
+                    class="mb-6 max-w-xl text-[14px] font-bold leading-relaxed sm:text-[15px] md:max-w-none md:text-[15px] lg:text-[16px]">
+                    Welcome to the Garrison Tailors, apparel inspired by the world of Peaky Blinders.
+                </p>
+
+                <div
+                    class="flex w-full max-w-[260px] flex-col gap-3 sm:max-w-none sm:flex-row sm:justify-center sm:gap-5 md:gap-6">
+                    <a href="products.htm"
+                        class="block bg-white px-6 py-2 text-center text-[14px] font-bold text-black hover:bg-neutral-200 sm:w-52 sm:py-2.5 md:w-56">
+                        T-Shirts
+                    </a>
+                    <a href="products.htm"
+                        class="block bg-white px-6 py-2 text-center text-[14px] font-bold text-black hover:bg-neutral-200 sm:w-52 sm:py-2.5 md:w-56">
+                        Sweatshirts
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-4 w-full bg-[#1a1a1a] md:my-5">
+            <div
+                class="mx-auto flex max-w-6xl px-4 py-3 text-[14px] font-bold leading-snug text-white md:px-6 md:py-2.5 md:text-[15px]">
+                <div class="mx-auto flex items-center gap-3">
+                    <svg class="h-5 w-5 shrink-0 -rotate-12 text-white" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m3 11 18-5v12L3 14v-3z" />
+                        <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+                    </svg>
+                    <p>Free UK Shipping over &pound;50 | Global Shipping Available</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="main2" class="w-full px-3 pb-10 md:px-6 md:pb-12">
+            <div class="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
+                <a href="products.htm" class="relative block aspect-square overflow-hidden">
+                    <img src="./img/main2a.webp" alt="T-Shirts" class="h-full w-full object-cover">
+                    <span
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-[#6e2438] px-5 py-2 text-[13px] font-bold whitespace-nowrap text-white transition-colors hover:bg-[rgb(129,53,72)] md:bottom-5 md:px-5 md:py-2 md:text-[13px] lg:bottom-6 lg:px-7 lg:py-2.5 lg:text-[14px]">
+                        T-Shirts
+                    </span>
+                </a>
+
+                <a href="products.htm" class="relative block aspect-square overflow-hidden">
+                    <img src="./img/main2b.webp" alt="Sweatshirts" class="h-full w-full object-cover">
+                    <span
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-[#6e2438] px-5 py-2 text-[13px] font-bold whitespace-nowrap text-white transition-colors hover:bg-[rgb(129,53,72)] md:bottom-5 md:px-5 md:py-2 md:text-[13px] lg:bottom-6 lg:px-7 lg:py-2.5 lg:text-[14px]">
+                        Sweatshirts
+                    </span>
+                </a>
+
+                <a href="products.htm" class="relative block aspect-square overflow-hidden">
+                    <img src="./img/main2c.webp" alt="Accessories" class="h-full w-full object-cover">
+                    <span
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-[#6e2438] px-5 py-2 text-[13px] font-bold whitespace-nowrap text-white transition-colors hover:bg-[rgb(129,53,72)] md:bottom-5 md:px-5 md:py-2 md:text-[13px] lg:bottom-6 lg:px-7 lg:py-2.5 lg:text-[14px]">
+                        Accessories
+                    </span>
+                </a>
+
+                <a href="products.htm" class="relative block aspect-square overflow-hidden">
+                    <img src="./img/main2d.webp" alt="Gift Guide" class="h-full w-full object-cover">
+                    <span
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-[#6e2438] px-5 py-2 text-[13px] font-bold whitespace-nowrap text-white transition-colors hover:bg-[rgb(129,53,72)] md:bottom-5 md:px-5 md:py-2 md:text-[13px] lg:bottom-6 lg:px-7 lg:py-2.5 lg:text-[14px]">
+                        Gift Guide
+                    </span>
+                </a>
+            </div>
+
+            <div class="mt-8 flex justify-center md:mt-10">
+                <a href="products.htm"
+                    class="bg-[#22303e] px-12 py-3.5 text-[14px] font-bold text-white hover:bg-[#1a2530] md:px-16 md:text-[15px]">
+                    Shop Gift Guide
+                </a>
+            </div>
+        </section>
+
+        <section id="main3" class="mx-auto max-w-6xl px-3 pb-12 md:px-6 md:pb-14">
+            <div class="grid grid-cols-2 gap-x-3 gap-y-7 md:grid-cols-4 md:gap-x-4 md:gap-y-8">
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3a.webp" alt="Peaky Blinders Christmas Jumper"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        Peaky Blinders Christmas Jumper
+                    </h3>
+                </a>
+
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3b.webp" alt="No F**king Fighting Hoodie"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        No F**king Fighting Hoodie
+                    </h3>
+                </a>
+
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3c.webp" alt="Peaky Blinders Winter Jumper"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        Peaky Blinders Winter Jumper
+                    </h3>
+                </a>
+
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3d.webp" alt="Small Heath T-Shirt"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        Small Heath T-Shirt
+                    </h3>
+                </a>
+
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3e.webp" alt="Final Notes Hoodie"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        Final Notes Hoodie
+                    </h3>
+                </a>
+
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3f.webp" alt="King of Hearts Limited Edition Backprint T-shirt"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        King of Hearts Limited Edition Backprint T-shirt
+                    </h3>
+                </a>
+
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3g.webp" alt="The Streets Belong to Us T-Shirt"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        The Streets Belong to Us T-Shirt
+                    </h3>
+                </a>
+
+                <a href="products.htm" class="block">
+                    <div class="aspect-[2/3] w-full overflow-hidden">
+                        <img src="./img/main3h.webp" alt="The Garrison Tavern Oversized T-Shirt"
+                            class="h-full w-full object-cover object-top">
+                    </div>
+                    <h3 class="mt-2.5 text-[13px] font-bold leading-snug text-neutral-900">
+                        The Garrison Tavern Oversized T-Shirt
+                    </h3>
+                </a>
+            </div>
+        </section>
+
+        <section id="main4" class="w-full px-3 pt-4 pb-12 md:px-6 md:pb-14">
+            <div class="relative">
+                <div class="overflow-hidden">
+                    <div id="main4-track" class="flex transition-transform duration-300 ease-out"></div>
+                </div>
+
+                <button id="main4-prev" type="button"
+                    class="hidden absolute top-[40%] left-1 z-10 h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-700 shadow-sm hover:bg-neutral-50 cursor-pointer">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m15 18-6-6 6-6" />
+                    </svg>
+                </button>
+
+                <button id="main4-next" type="button"
+                    class="hidden absolute top-[40%] right-1 z-10 h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-700 shadow-sm hover:bg-neutral-50 cursor-pointer">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m9 18 6-6-6-6" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="mt-9 flex justify-center md:mt-11">
+                <a href="products.htm"
+                    class="w-full max-w-[280px] bg-[#22303e] px-8 py-3 text-center text-[13px] font-bold text-white hover:bg-[#1a2530] md:w-72 md:px-0">
+                    Shop Best Sellers
+                </a>
+            </div>
+        </section>
+
+        <section id="main5" class="w-full bg-[rgb(37,54,70)] text-white">
+            <div class="grid grid-cols-2 md:grid-cols-4">
+                <div class="aspect-square overflow-hidden">
+                    <img src="./img/main5a.webp" alt="Tommy Shelby on horse" class="h-full w-full object-cover">
+                </div>
+                <div class="aspect-square overflow-hidden">
+                    <img src="./img/main5b.webp" alt="Birmingham canal yard" class="h-full w-full object-cover">
+                </div>
+                <div class="aspect-square overflow-hidden">
+                    <img src="./img/main5c.webp" alt="Peaky Blinders women" class="h-full w-full object-cover">
+                </div>
+                <div class="aspect-square overflow-hidden">
+                    <img src="./img/main5d.webp" alt="Small Heath street fire" class="h-full w-full object-cover">
+                </div>
+            </div>
+
+            <div class="mx-auto max-w-6xl px-5 py-12 md:px-6 md:py-14">
+                <h2 class="mb-6 text-[22px] font-bold leading-snug sm:text-[26px]">
+                    By Order of the Peaky Blinders
+                </h2>
+                <p class="mb-6 text-[15px] leading-relaxed">
+                    Step into the world of <em class="italic">Peaky Blinders</em> with the official merchandise range
+                    that celebrates the show&rsquo;s unmistakable style, atmosphere, and unforgettable characters. Our
+                    range captures the spirit of the series through bold graphics, vintage-inspired details, and designs
+                    that pay tribute to the iconic moments fans love. From t-shirts, sweatshirt, hoodies and
+                    accessories, every piece is created to bring a touch of the show&rsquo;s character into everyday
+                    life.
+                </p>
+                <p class="text-[15px] leading-relaxed">
+                    Working closely with the creative team behind the iconic show, we ensure that each item reflects the
+                    authenticity and attitude that made the series a global phenomenon. Whether you&rsquo;re drawn to
+                    the striking visuals, memorable quotes, or distinctive personality of the cast, this is the place to
+                    find high-quality goods designed for fans who want to carry a bit of Birmingham&rsquo;s grit and
+                    charm with them.
+                </p>
+            </div>
+
+            <div class="aspect-square w-full overflow-hidden md:aspect-auto md:h-[420px] lg:h-[480px]">
+                <img src="./img/main5e.webp" alt="Peaky Blinders in the field"
+                    class="h-full w-full object-cover object-top">
+            </div>
+        </section>
+
+        <section id="main6" class="w-full bg-white">
+            <div class="mx-auto max-w-6xl px-4 py-10 md:px-6 md:py-12">
+                <h2
+                    class="mx-auto mb-7 max-w-[300px] text-center text-[23px] font-bold leading-snug text-neutral-900 sm:max-w-none md:mb-9 md:text-[23px]">
+                    The Best from the Garrison Tailors
+                </h2>
+
+                <div class="grid grid-cols-2 gap-x-3 gap-y-6 md:grid-cols-4 md:gap-x-4">
+                    <a href="products.htm" class="block">
+                        <div class="aspect-square w-full overflow-hidden">
+                            <img src="./img/main6a.webp" alt="Men's Bestsellers" class="h-full w-full object-cover">
+                        </div>
+                        <h3 class="mt-2 text-[12px] font-bold text-neutral-900 sm:text-[13px]">
+                            Men&rsquo;s Bestsellers
+                        </h3>
+                    </a>
+
+                    <a href="products.htm" class="block">
+                        <div class="aspect-square w-full overflow-hidden">
+                            <img src="./img/main6b.webp" alt="Women's Bestsellers" class="h-full w-full object-cover">
+                        </div>
+                        <h3 class="mt-2 text-[12px] font-bold text-neutral-900 sm:text-[13px]">
+                            Women&rsquo;s Bestsellers
+                        </h3>
+                    </a>
+
+                    <a href="products.htm" class="block">
+                        <div class="aspect-square w-full overflow-hidden">
+                            <img src="./img/main6c.webp" alt="Oversized Collection" class="h-full w-full object-cover">
+                        </div>
+                        <h3 class="mt-2 text-[12px] font-bold text-neutral-900 sm:text-[13px]">
+                            Oversized Collection
+                        </h3>
+                    </a>
+
+                    <a href="products.htm" class="block">
+                        <div class="aspect-square w-full overflow-hidden">
+                            <img src="./img/main6d.webp" alt="Shop Gifts" class="h-full w-full object-cover">
+                        </div>
+                        <h3 class="mt-2 text-[12px] font-bold text-neutral-900 sm:text-[13px]">
+                            Shop Gifts
+                        </h3>
+                    </a>
+                </div>
+
+                <div class="mt-8 flex justify-center md:mt-10">
+                    <a href="products.htm"
+                        class="w-full max-w-[320px] bg-[#22303e] px-8 py-2.5 text-center text-[13px] font-bold text-white hover:bg-[#1a2530] md:w-72 md:px-0">
+                        Shop All
+                    </a>
+                </div>
+            </div>
+
+            <div class="w-full bg-[#6e2438] px-4 py-10 text-white md:px-6 md:py-12">
+                <div class="mx-auto max-w-6xl">
+                    <h2
+                        class="mb-9 text-center text-[20px] font-bold leading-snug sm:text-[22px] md:mb-10 md:text-[23px]">
+                        Shelby Quality Guaranteed
+                    </h2>
+
+                    <div class="grid grid-cols-2 gap-x-4 gap-y-9 md:grid-cols-4 md:gap-8">
+                        <div class="flex flex-col items-center gap-3 text-center">
+                            <svg class="h-9 w-9 text-white md:h-10 md:w-10" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 20v-9" />
+                                <path d="M12 11c0-4-3.5-6-7-6 0 3.5 2.5 6 7 6Z" />
+                                <path d="M12 13c0-3.5 3-5.5 6.5-5.5 0 3-2 5.5-6.5 5.5Z" />
+                            </svg>
+                            <p class="text-[12px] font-bold sm:text-[13px]">100% Organic Cotton</p>
+                        </div>
+
+                        <div class="flex flex-col items-center gap-3 text-center">
+                            <svg class="h-9 w-9 text-white md:h-10 md:w-10" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M3.6 9h16.8" />
+                                <path d="M3.6 15h16.8" />
+                                <path d="M12 3a13.5 13.5 0 0 0 0 18" />
+                                <path d="M12 3a13.5 13.5 0 0 1 0 18" />
+                            </svg>
+                            <p class="text-[12px] font-bold sm:text-[13px]">Worldwide Shipping</p>
+                        </div>
+
+                        <div class="flex flex-col items-center gap-3 text-center">
+                            <svg class="h-9 w-9 text-white md:h-10 md:w-10" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 11a8 8 0 0 0-14.5-4.6L4 8" />
+                                <path d="M4 3v5h5" />
+                                <path d="M4 13a8 8 0 0 0 14.5 4.6L20 16" />
+                                <path d="M20 21v-5h-5" />
+                            </svg>
+                            <p class="text-[12px] font-bold sm:text-[13px]">Hassle-Free Returns</p>
+                        </div>
+
+                        <div class="flex flex-col items-center gap-3 text-center">
+                            <svg class="h-9 w-9 text-white md:h-10 md:w-10" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 9.5 12 6l8 3.5v8L12 21l-8-3.5v-8Z" />
+                                <path d="M12 21v-8" />
+                                <path d="M4 9.5 12 13l8-3.5" />
+                                <path d="M2 7l2 2.5L12 6l8 3.5 2-2.5" />
+                            </svg>
+                            <p class="text-[12px] font-bold sm:text-[13px]">Plastic Free Mailers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="main7" class="w-full bg-black text-white">
+            <div class="mx-auto max-w-[380px] px-5 pt-14 pb-12 md:max-w-[440px] md:pt-16">
+                <h2 class="mb-4 text-center text-[24px] font-bold leading-snug sm:text-[26px]">
+                    Don&rsquo;t Miss Out
+                </h2>
+                <p class="mb-8 text-center text-[13px] leading-relaxed sm:text-[14px]">
+                    Stay up to date on our latest product launches, offers and store updates. By order of the Peaky
+                    Blinders.
+                </p>
+
+                <form id="newsletter-form" novalidate>
+                    <div class="relative mb-5">
+                        <input id="first-name" type="text" placeholder="First name"
+                            class="w-full border border-neutral-500 bg-transparent px-4 py-3 text-[13px] text-white placeholder-white/90 focus:border-white focus:outline-none sm:text-[14px]">
+                        <span id="first-name-error"
+                            class="absolute -bottom-2 right-2 bg-black px-1.5 text-[11px] text-white">
+                            This field is required
+                        </span>
+                    </div>
+
+                    <div class="relative mb-5">
+                        <input id="newsletter-email" type="email" placeholder="Email"
+                            class="w-full border border-neutral-500 bg-transparent px-4 py-3 text-[13px] text-white placeholder-white/90 focus:border-white focus:outline-none sm:text-[14px]">
+                        <span id="email-error"
+                            class="absolute -bottom-2 right-2 bg-black px-1.5 text-[11px] text-white">
+                            This field is required
+                        </span>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-[#263442] py-3 text-center text-[13px] font-bold text-white hover:bg-[#1a2530] sm:text-[14px] cursor-pointer">
+                        Subscribe
+                    </button>
+
+                    <p id="subscribe-message" class="hidden mt-3 text-center text-[13px] font-bold text-emerald-400">
+                        Thank you for subscribing!
+                    </p>
+                </form>
+
+                <a href="#privacy-policy" class="mt-5 inline-block text-[13px] font-bold text-white hover:opacity-75">
+                    Privacy policy
+                </a>
+            </div>
+
+            <div class="mx-auto max-w-6xl px-4 md:px-6">
+                <div class="border-t border-neutral-800 py-14 md:py-10">
+                    <div
+                        class="flex flex-col items-center justify-center gap-20 md:flex-row md:justify-around md:gap-0">
+                        <a href="#instagram" aria-label="Instagram" class="text-white hover:opacity-75">
+                            <svg class="h-16 w-16 md:h-12 md:w-12" viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" fill="currentColor" />
+                                <rect x="5.5" y="5.5" width="13" height="13" rx="3.5" fill="none" stroke="black"
+                                    stroke-width="1.8" />
+                                <circle cx="12" cy="12" r="3" fill="none" stroke="black" stroke-width="1.8" />
+                                <circle cx="15.8" cy="8.2" r="1" fill="black" />
+                            </svg>
+                        </a>
+
+                        <a href="#facebook" aria-label="Facebook" class="text-white hover:opacity-75">
+                            <svg class="h-16 w-16 md:h-12 md:w-12" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M5 2h14a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3h-3.8v-7.5h2.5l.4-3h-2.9V9.6c0-.87.24-1.46 1.5-1.46H18V5.46c-.28-.04-1.24-.12-2.36-.12-2.34 0-3.94 1.43-3.94 4.05V11.5H9.2v3h2.5V22H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3Z" />
+                            </svg>
+                        </a>
+
+                        <a href="#youtube" aria-label="YouTube" class="text-white hover:opacity-75">
+                            <svg class="h-16 w-16 md:h-12 md:w-12" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45A2.75 2.75 0 0 0 2.42 7.19 28.6 28.6 0 0 0 2 12a28.6 28.6 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94A28.6 28.6 0 0 0 22 12a28.6 28.6 0 0 0-.42-4.81ZM10 15.2V8.8l5.5 3.2L10 15.2Z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="border-t border-b border-neutral-800 px-2 py-4">
+                    <p class="text-center text-[12px] leading-[1.7] text-white sm:text-[13px]">
+                        PEAKY BLINDERS &copy; 2013 - 2026 Garrison Drama Limited. Peaky Blinders is a registered
+                        trademark, used under licence from Banijay Entertainment.
+                    </p>
+                </div>
+            </div>
+
+            <div class="relative h-[500px] w-full overflow-hidden sm:h-[540px] md:h-[380px] lg:h-[440px]">
+                <img src="./img/main7.webp" alt="Peaky Blinders vintage posters"
+                    class="h-full w-full object-cover object-center">
+                <div
+                    class="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-black via-black/70 to-transparent">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black text-white">
+        <div class="mx-auto grid max-w-6xl grid-cols-1 gap-11 px-6 py-12 md:grid-cols-2 lg:grid-cols-4">
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Menu</h3>
+                <ul class="flex flex-col gap-4 text-[15px]">
+                    <li><a href="#men" class="hover:opacity-70">Men</a></li>
+                    <li><a href="#women" class="hover:opacity-70">Women</a></li>
+                    <li><a href="#t-shirts" class="hover:opacity-70">T-Shirts</a></li>
+                    <li><a href="#sweatshirts-hoodies" class="hover:opacity-70">Sweatshirts &amp; Hoodies</a></li>
+                    <li><a href="#oversized" class="hover:opacity-70">Oversized</a></li>
+                    <li><a href="#accessories" class="hover:opacity-70">Accessories</a></li>
+                    <li><a href="#gift-guide" class="hover:opacity-70">Gift Guide</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Help</h3>
+                <ul class="flex flex-col gap-4 text-[15px]">
+                    <li><a href="#help-centre" class="hover:opacity-70">Help Centre</a></li>
+                    <li><a href="#my-order" class="hover:opacity-70">My Order</a></li>
+                    <li><a href="#delivery" class="hover:opacity-70">Delivery</a></li>
+                    <li><a href="#returns-exchanges" class="hover:opacity-70">Returns &amp; Exchanges</a></li>
+                    <li><a href="#sizing" class="hover:opacity-70">Sizing</a></li>
+                    <li><a href="#report-trademark" class="hover:opacity-70">Report Trademark Infringement</a></li>
+                    <li><a href="#privacy-policy" class="hover:opacity-70">Privacy Policy</a></li>
+                    <li><a href="#terms-of-sale" class="hover:opacity-70">Terms of Sale</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Pay With Confidence</h3>
+                <p class="mb-4 text-[15px] leading-relaxed">
+                    Our products are made from sustainable materials and printed in a renewable energy powered factory.
+                </p>
+                <p class="mb-6 text-[13px] leading-relaxed text-neutral-300">
+                    Our cart is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+                </p>
+                <div class="flex items-center gap-3">
+                    <div
+                        class="flex h-7 w-11 items-center justify-center rounded-sm bg-white text-black font-menu text-[11px] font-bold tracking-tight italic">
+                        VISA
+                    </div>
+                    <div
+                        class="flex h-7 w-11 flex-col items-center justify-center rounded-sm bg-white text-black font-menu">
+                        <div class="flex items-center">
+                            <span class="h-3 w-3 rounded-full bg-black"></span>
+                            <span class="-ml-1.5 h-3 w-3 rounded-full bg-neutral-500/80"></span>
+                        </div>
+                        <span class="text-[6px] font-bold leading-none mt-0.5">mastercard</span>
+                    </div>
+                    <div
+                        class="flex h-7 w-11 flex-col items-center justify-center rounded-sm bg-white text-black font-menu text-[9px] font-bold leading-none">
+                        <span>AM</span>
+                        <span>EX</span>
+                    </div>
+                    <div
+                        class="flex h-7 w-11 items-center justify-center rounded-sm bg-white text-black font-menu text-[10px] font-bold italic">
+                        PayPal
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Currency</h3>
+                <div class="flex items-center gap-5">
+                    <button type="button" data-currency="GBP"
+                        class="currency-btn border-b-2 border-white pb-1.5 text-[24px] leading-none text-white cursor-pointer">
+                        &pound;
+                    </button>
+                    <button type="button" data-currency="USD"
+                        class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        $
+                    </button>
+                    <button type="button" data-currency="EUR"
+                        class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        &euro;
+                    </button>
+                    <button type="button" data-currency="CAD"
+                        class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        $<span class="text-[11px] align-sub">C</span>
+                    </button>
+                    <button type="button" data-currency="AUD"
+                        class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        $<span class="text-[11px] align-sub">A</span>
+                    </button>
+                    <button type="button" data-currency="JPY"
+                        class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        &yen;
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-[#3b3b3b] text-white">
+            <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-7 px-4 py-5 text-[14px]">
+                <a href="#contact" class="hover:opacity-75">Contact</a>
+                <a href="#terms" class="hover:opacity-75">Terms</a>
+                <a href="#remill" class="hover:opacity-75">Remill</a>
+                <a href="#shipping" class="hover:opacity-75">Shipping</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="header.js"></script>
+    <script src="main1.js"></script>
+    <script src="main2.js"></script>
+    <script src="main4.js"></script>
+    <script src="main6.js"></script>
+    <script src="main7.js"></script>
+    <script src="footer.js"></script>
+</body>
+
+</html>

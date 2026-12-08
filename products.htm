@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peaky Blinders Mens Clothing | Peaky Blinders Official Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lato:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="bg-white text-neutral-900 font-sans antialiased">
+    <div id="announcement-bar" class="bg-[#8f1c1e] text-white">
+        <div class="mx-auto flex max-w-6xl items-center justify-center gap-2 px-4 py-2 text-center text-[13px] leading-[1.35]">
+            <span aria-hidden="true">&#127873;</span>
+            <p>
+                Last Christmas post: 20th December. <a href="#delivery" class="underline hover:opacity-80">Details</a>
+            </p>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-40 bg-black text-white">
+        <div id="header-inner" class="mx-auto grid min-h-16 max-w-6xl grid-cols-[1fr_auto_1fr] items-center px-3.5 transition-all duration-300 md:flex md:min-h-20 md:justify-between md:gap-6 md:px-6 md:py-2.5">
+            <div class="flex items-center justify-self-start md:hidden">
+                <button id="menu-btn" type="button" class="inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="justify-self-center md:flex md:flex-1 md:items-center md:gap-7 lg:gap-9">
+                <a href="index.htm" class="block shrink-0">
+                    <img id="site-logo" src="./img/logo.webp" alt="Peaky Blinders Official Store" class="h-10 w-auto object-contain transition-all duration-300 md:h-12">
+                </a>
+
+                <nav class="hidden md:flex md:flex-wrap md:items-center md:gap-x-5 md:gap-y-2.5 lg:gap-x-6 font-menu text-[13px] font-bold uppercase tracking-wide">
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Men</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Women</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">T-Shirts</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Sweatshirts &amp; Hoodies</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Oversized</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Accessories</a>
+                    <a href="products.htm" class="whitespace-nowrap hover:opacity-70">Gift Guide</a>
+                </nav>
+            </div>
+
+            <div class="flex shrink-0 items-center gap-1.5 justify-self-end sm:gap-2.5 md:gap-3">
+                <button id="wishlist-btn" type="button" class="relative inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19.5 12.572 12 20l-7.5-7.428A5 5 0 1 1 12 6.006a5 5 0 1 1 7.5 6.572" />
+                    </svg>
+                    <span id="wishlist-count" class="hidden absolute -top-0.5 -right-0.5 min-w-4 h-4 rounded-full bg-[#8f1c1e] px-1 text-[10px] font-bold leading-4 text-white text-center">0</span>
+                </button>
+
+                <button id="search-btn" type="button" class="inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="7.5" />
+                        <path d="m20 20-3.8-3.8" />
+                    </svg>
+                </button>
+
+                <button id="cart-btn" type="button" class="relative inline-flex items-center justify-center p-1 text-white hover:opacity-75">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 8h14l1 12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1L5 8Z" />
+                        <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" />
+                    </svg>
+                    <span id="cart-count" class="hidden absolute -top-0.5 -right-0.5 min-w-4 h-4 rounded-full bg-[#8f1c1e] px-1 text-[10px] font-bold leading-4 text-white text-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="menu-backdrop" class="fixed inset-0 z-50 bg-black/40 opacity-0 pointer-events-none transition-opacity duration-300 md:hidden"></div>
+
+    <aside id="mobile-menu" class="fixed inset-y-0 left-0 z-50 w-[46%] min-w-[230px] max-w-[300px] -translate-x-full bg-black text-white font-menu transition-transform duration-300 ease-out md:hidden">
+        <nav class="flex flex-col gap-7 px-6 pt-12 pb-8 text-[15px] font-bold">
+            <a href="products.htm" class="hover:opacity-70">Men</a>
+            <a href="products.htm" class="hover:opacity-70">Women</a>
+            <a href="products.htm" class="hover:opacity-70">T-Shirts</a>
+            <a href="products.htm" class="hover:opacity-70">Sweatshirts &amp; Hoodies</a>
+            <a href="products.htm" class="hover:opacity-70">Oversized</a>
+            <a href="products.htm" class="hover:opacity-70">Accessories</a>
+            <a href="products.htm" class="hover:opacity-70">Gift Guide</a>
+        </nav>
+    </aside>
+
+    <main>
+        <div class="mx-auto max-w-6xl md:px-6">
+            <section class="relative h-[300px] w-full overflow-hidden sm:h-[320px] md:h-[340px]">
+                <img src="./img/products1.webp" alt="Peaky Blinders Mens Clothing" class="absolute inset-0 h-full w-full object-cover object-top">
+                <div class="absolute inset-0 bg-black/25"></div>
+
+                <div class="relative z-10 flex h-full flex-col justify-center px-5 pt-10 text-white md:px-8">
+                    <h1 class="mb-3 text-[24px] font-bold leading-snug sm:text-[28px] md:text-[32px]">
+                        Peaky Blinders Mens Clothing
+                    </h1>
+                    <p class="max-w-3xl text-[13px] font-bold leading-relaxed sm:text-[14px]">
+                        Step into the world of the Shelbys with peaky blinders mens clothing. From vintage style mens clothing to 1920s style mens tops, capture the grit and heritage of Small Heath in every thread.
+                    </p>
+                </div>
+            </section>
+        </div>
+
+        <section class="mx-auto max-w-6xl px-4 py-4 md:px-6 md:py-5">
+            <div class="flex items-start justify-between gap-4">
+                <p id="desc-text" class="line-clamp-1 text-[13px] leading-relaxed text-neutral-900 sm:text-[14px]">
+                    Embrace the unmistakable Shelby swagger with our exclusive range of peaky blinders mens clothing. Built for those who value heritage and grit, this peaky blinders menswear collection offers a sharp aesthetic grounded in the smoky streets of post-war Birmingham. Our selection of vintage style mens clothing includes iconic Tommy Shelby graphic tees and authentic Small Heath clothing designs. Whether you are looking for 1920s style mens tops or bold oversized fits, each piece reflects the resilience and ambition of the era. This peaky blinders apparel range delivers premium quality and timeless style, allowing fans to carry a piece of the show identity. From the boxing club designs to classic peaky blinders clothes for men, our garments are crafted with purpose. Explore our mens peaky blinders clothing for a look that is bold, iconic, and grounded in conviction. Every item in this 1920s peaky blinders mens shirts and tees selection is unmistakably Peaky.
+                </p>
+
+                <button id="desc-toggle-btn" type="button" aria-label="Toggle description" class="shrink-0 p-1.5 -m-1.5 text-black cursor-pointer">
+                    <svg id="desc-arrow" class="h-3.5 w-3.5 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                        <path d="M0 1 L6 7 L12 1 Z" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="mx-auto max-w-6xl px-4 pt-2 pb-6 md:px-6 md:pb-8">
+            <div class="flex items-stretch gap-3 md:items-center md:gap-4">
+                <div class="hidden shrink-0 items-center gap-2.5 pr-2 text-[14px] font-bold text-neutral-900 md:flex">
+                    <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <circle cx="8" cy="6" r="2" fill="white" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <circle cx="16" cy="12" r="2" fill="white" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                        <circle cx="10" cy="18" r="2" fill="white" />
+                    </svg>
+                    <span>Filters</span>
+                </div>
+
+                <div class="relative hidden flex-1 md:block">
+                    <span class="absolute -top-2 left-2.5 z-10 bg-white px-1 text-[11px] text-neutral-500">Types</span>
+                    <button id="desktop-type-btn" type="button" class="flex h-12 w-full items-center justify-between border border-neutral-300 bg-white px-3.5 text-[13px] text-neutral-800 hover:border-neutral-400 lg:text-[14px] cursor-pointer">
+                        <span id="desktop-type-label">All types</span>
+                        <svg id="desktop-type-arrow" class="h-3 w-3 shrink-0 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                            <path d="M0 1 L6 7 L12 1 Z" />
+                        </svg>
+                    </button>
+
+                    <div id="desktop-type-menu" class="hidden absolute top-full left-0 right-0 z-30 border border-t-0 border-neutral-300 bg-white shadow-md">
+                        <button type="button" data-filter-type="" class="desktop-type-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">All types</button>
+                        <button type="button" data-filter-type="T-Shirts" class="desktop-type-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">T-Shirts</button>
+                        <button type="button" data-filter-type="Sweatshirts" class="desktop-type-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">Sweatshirts</button>
+                        <button type="button" data-filter-type="Hoodies" class="desktop-type-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">Hoodies</button>
+                        <button type="button" data-filter-type="Accessories" class="desktop-type-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">Accessories</button>
+                    </div>
+                </div>
+
+                <div class="relative hidden flex-1 md:block">
+                    <span class="absolute -top-2 left-2.5 z-10 bg-white px-1 text-[11px] text-neutral-500">Sizes</span>
+                    <button id="desktop-size-btn" type="button" class="flex h-12 w-full items-center justify-between border border-neutral-300 bg-white px-3.5 text-[13px] text-neutral-800 hover:border-neutral-400 lg:text-[14px] cursor-pointer">
+                        <span id="desktop-size-label">All sizes</span>
+                        <svg id="desktop-size-arrow" class="h-3 w-3 shrink-0 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                            <path d="M0 1 L6 7 L12 1 Z" />
+                        </svg>
+                    </button>
+
+                    <div id="desktop-size-menu" class="hidden absolute top-full left-0 right-0 z-30 border border-t-0 border-neutral-300 bg-white shadow-md">
+                        <button type="button" data-filter-size="" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">All sizes</button>
+                        <button type="button" data-filter-size="XS" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">XS</button>
+                        <button type="button" data-filter-size="S" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">S</button>
+                        <button type="button" data-filter-size="M" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">M</button>
+                        <button type="button" data-filter-size="L" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">L</button>
+                        <button type="button" data-filter-size="XL" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">XL</button>
+                        <button type="button" data-filter-size="XXL" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">XXL</button>
+                        <button type="button" data-filter-size="XXXL" class="desktop-size-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">XXXL</button>
+                    </div>
+                </div>
+
+                <div class="relative hidden flex-1 md:block">
+                    <span class="absolute -top-2 left-2.5 z-10 bg-white px-1 text-[11px] text-neutral-500">Colours</span>
+                    <button id="desktop-color-btn" type="button" class="flex h-12 w-full items-center justify-between border border-neutral-300 bg-white px-3.5 text-[13px] text-neutral-800 hover:border-neutral-400 lg:text-[14px] cursor-pointer">
+                        <span id="desktop-color-label">All colours</span>
+                        <svg id="desktop-color-arrow" class="h-3 w-3 shrink-0 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                            <path d="M0 1 L6 7 L12 1 Z" />
+                        </svg>
+                    </button>
+
+                    <div id="desktop-color-menu" class="hidden absolute top-full left-0 right-0 z-30 border border-t-0 border-neutral-300 bg-white shadow-md">
+                        <button type="button" data-filter-color="" class="desktop-color-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">All colours</button>
+                        <button type="button" data-filter-color="White" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-white"></span><span>White</span>
+                        </button>
+                        <button type="button" data-filter-color="Black" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-black"></span><span>Black</span>
+                        </button>
+                        <button type="button" data-filter-color="Grey" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-[#cac8cc]"></span><span>Grey</span>
+                        </button>
+                        <button type="button" data-filter-color="Navy" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-[#0d1b30]"></span><span>Navy</span>
+                        </button>
+                        <button type="button" data-filter-color="Red" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-[#a81c28]"></span><span>Red</span>
+                        </button>
+                        <button type="button" data-filter-color="Orange" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-[#f07818]"></span><span>Orange</span>
+                        </button>
+                        <button type="button" data-filter-color="Green" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-[#23312d]"></span><span>Green</span>
+                        </button>
+                        <button type="button" data-filter-color="Beige" class="desktop-color-option flex w-full items-center gap-2.5 px-4 py-2 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                            <span class="h-4 w-5 shrink-0 border border-neutral-400 bg-[#ded7c8]"></span><span>Beige</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="relative flex-1">
+                    <span class="absolute -top-2 left-2.5 z-10 bg-white px-1 text-[11px] text-neutral-500">Sort By</span>
+                    <button id="sort-btn" type="button" class="flex h-12 w-full items-center justify-between border border-neutral-300 bg-white px-3.5 text-[13px] text-neutral-800 hover:border-neutral-400 lg:text-[14px] cursor-pointer">
+                        <span id="sort-label">Recommended</span>
+                        <svg id="sort-arrow" class="h-3 w-3 shrink-0 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                            <path d="M0 1 L6 7 L12 1 Z" />
+                        </svg>
+                    </button>
+
+                    <div id="sort-menu" class="hidden absolute top-full left-0 right-0 z-30 border border-t-0 border-neutral-300 bg-white shadow-md">
+                        <button type="button" data-sort="new" class="sort-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">New In</button>
+                        <button type="button" data-sort="bestselling" class="sort-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">Bestselling</button>
+                        <button type="button" data-sort="price_asc" class="sort-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">Price Low to High</button>
+                        <button type="button" data-sort="price_desc" class="sort-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">Price High to Low</button>
+                        <button type="button" data-sort="recommended" class="sort-option block w-full px-4 py-2.5 text-left text-[13px] text-neutral-800 hover:bg-neutral-100 cursor-pointer">Recommended</button>
+                    </div>
+                </div>
+
+                <button id="filters-btn" type="button" class="flex h-12 w-[38%] items-center justify-center gap-2.5 border border-neutral-300 bg-white px-4 text-[14px] text-neutral-900 hover:bg-neutral-50 sm:w-44 md:hidden cursor-pointer">
+                    <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <circle cx="8" cy="6" r="2" fill="white" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <circle cx="16" cy="12" r="2" fill="white" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                        <circle cx="10" cy="18" r="2" fill="white" />
+                    </svg>
+                    <span>Filters</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="products-grid-section" class="mx-auto max-w-6xl px-4 pb-12 md:px-6 min-h-[30vh]">
+            <div id="products-grid" class="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-4 md:gap-x-5 md:gap-y-10 lg:gap-x-6 lg:gap-y-12"></div>
+
+            <div class="mx-auto max-w-md pt-12 pb-4 text-center md:pt-14 md:pb-6">
+                <div class="mb-3 flex items-center justify-center gap-1 text-[#f5b915]">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                    </svg>
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                    </svg>
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                    </svg>
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                    </svg>
+                    <svg class="h-4 w-4" viewBox="0 0 24 24">
+                        <defs>
+                            <linearGradient id="star-half-fill">
+                                <stop offset="75%" stop-color="#f5b915" />
+                                <stop offset="75%" stop-color="transparent" />
+                            </linearGradient>
+                        </defs>
+                        <path fill="url(#star-half-fill)" d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                    </svg>
+                </div>
+                <p class="text-[14px] leading-relaxed text-neutral-900 sm:text-[15px]">
+                    Products in this collection average 4.9 stars from 27 customer reviews
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <div id="filter-backdrop" class="fixed inset-0 z-50 bg-black/40 opacity-0 pointer-events-none transition-opacity duration-300 md:hidden"></div>
+
+    <aside id="filter-drawer" class="fixed inset-y-0 right-0 z-50 w-[52%] min-w-[250px] max-w-[340px] translate-x-full bg-white text-neutral-900 shadow-xl transition-transform duration-300 ease-out overflow-y-auto md:hidden">
+        <div class="flex items-center justify-between border-b border-neutral-200 px-5 py-4">
+            <h2 class="text-[16px] font-bold">Filters</h2>
+            <button id="filter-close-btn" type="button" class="p-1 text-lg leading-none text-neutral-600 hover:text-black cursor-pointer">&times;</button>
+        </div>
+
+        <div>
+            <button type="button" class="filter-accordion-btn flex w-full items-center justify-between border-b border-neutral-200 px-5 py-4 text-left text-[14px] font-bold text-neutral-900 cursor-pointer">
+                <span>Types</span>
+                <svg class="filter-accordion-arrow h-3 w-3 shrink-0 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                    <path d="M0 1 L6 7 L12 1 Z" />
+                </svg>
+            </button>
+            <div class="filter-accordion-panel hidden">
+                <button type="button" data-filter-type="T-Shirts" class="filter-type-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">T-Shirts</button>
+                <button type="button" data-filter-type="Sweatshirts" class="filter-type-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">Sweatshirts</button>
+                <button type="button" data-filter-type="Hoodies" class="filter-type-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">Hoodies</button>
+                <button type="button" data-filter-type="Accessories" class="filter-type-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">Accessories</button>
+            </div>
+        </div>
+
+        <div>
+            <button type="button" class="filter-accordion-btn flex w-full items-center justify-between border-b border-neutral-200 px-5 py-4 text-left text-[14px] font-bold text-neutral-900 cursor-pointer">
+                <span>Sizes</span>
+                <svg class="filter-accordion-arrow h-3 w-3 shrink-0 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                    <path d="M0 1 L6 7 L12 1 Z" />
+                </svg>
+            </button>
+            <div class="filter-accordion-panel hidden">
+                <button type="button" data-filter-size="XS" class="filter-size-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">XS</button>
+                <button type="button" data-filter-size="S" class="filter-size-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">S</button>
+                <button type="button" data-filter-size="M" class="filter-size-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">M</button>
+                <button type="button" data-filter-size="L" class="filter-size-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">L</button>
+                <button type="button" data-filter-size="XL" class="filter-size-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">XL</button>
+                <button type="button" data-filter-size="XXL" class="filter-size-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">XXL</button>
+                <button type="button" data-filter-size="XXXL" class="filter-size-btn block w-full border-b border-neutral-200 px-7 py-3.5 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">XXXL</button>
+            </div>
+        </div>
+
+        <div>
+            <button type="button" class="filter-accordion-btn flex w-full items-center justify-between border-b border-neutral-200 px-5 py-4 text-left text-[14px] font-bold text-neutral-900 cursor-pointer">
+                <span>Colours</span>
+                <svg class="filter-accordion-arrow h-3 w-3 shrink-0 transition-transform duration-200" viewBox="0 0 12 8" fill="currentColor">
+                    <path d="M0 1 L6 7 L12 1 Z" />
+                </svg>
+            </button>
+            <div class="filter-accordion-panel hidden">
+                <button type="button" data-filter-color="White" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-white"></span>
+                    <span>White</span>
+                </button>
+                <button type="button" data-filter-color="Black" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-black"></span>
+                    <span>Black</span>
+                </button>
+                <button type="button" data-filter-color="Grey" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-[#cac8cc]"></span>
+                    <span>Grey</span>
+                </button>
+                <button type="button" data-filter-color="Navy" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-[#0d1b30]"></span>
+                    <span>Navy</span>
+                </button>
+                <button type="button" data-filter-color="Red" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-[#a81c28]"></span>
+                    <span>Red</span>
+                </button>
+                <button type="button" data-filter-color="Orange" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-[#f07818]"></span>
+                    <span>Orange</span>
+                </button>
+                <button type="button" data-filter-color="Green" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-[#23312d]"></span>
+                    <span>Green</span>
+                </button>
+                <button type="button" data-filter-color="Beige" class="filter-color-btn flex w-full items-center gap-3.5 border-b border-neutral-200 px-5 py-3 text-left text-[14px] text-neutral-800 hover:bg-neutral-50 cursor-pointer">
+                    <span class="h-6 w-9 shrink-0 border border-neutral-400 bg-[#ded7c8]"></span>
+                    <span>Beige</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="p-5">
+            <button id="clear-filters-btn" type="button" class="w-full border border-neutral-300 py-2.5 text-[13px] font-bold text-neutral-800 hover:bg-neutral-100 cursor-pointer">
+                Clear Filters
+            </button>
+        </div>
+    </aside>
+
+    <footer class="bg-black text-white">
+        <div class="mx-auto grid max-w-6xl grid-cols-1 gap-11 px-6 py-12 md:grid-cols-2 lg:grid-cols-4">
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Menu</h3>
+                <ul class="flex flex-col gap-4 text-[15px]">
+                    <li><a href="products.htm" class="hover:opacity-70">Men</a></li>
+                    <li><a href="products.htm" class="hover:opacity-70">Women</a></li>
+                    <li><a href="products.htm" class="hover:opacity-70">T-Shirts</a></li>
+                    <li><a href="products.htm" class="hover:opacity-70">Sweatshirts &amp; Hoodies</a></li>
+                    <li><a href="products.htm" class="hover:opacity-70">Oversized</a></li>
+                    <li><a href="products.htm" class="hover:opacity-70">Accessories</a></li>
+                    <li><a href="products.htm" class="hover:opacity-70">Gift Guide</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Help</h3>
+                <ul class="flex flex-col gap-4 text-[15px]">
+                    <li><a href="#help-centre" class="hover:opacity-70">Help Centre</a></li>
+                    <li><a href="#my-order" class="hover:opacity-70">My Order</a></li>
+                    <li><a href="#delivery" class="hover:opacity-70">Delivery</a></li>
+                    <li><a href="#returns-exchanges" class="hover:opacity-70">Returns &amp; Exchanges</a></li>
+                    <li><a href="#sizing" class="hover:opacity-70">Sizing</a></li>
+                    <li><a href="#report-trademark" class="hover:opacity-70">Report Trademark Infringement</a></li>
+                    <li><a href="#privacy-policy" class="hover:opacity-70">Privacy Policy</a></li>
+                    <li><a href="#terms-of-sale" class="hover:opacity-70">Terms of Sale</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Pay With Confidence</h3>
+                <p class="mb-4 text-[15px] leading-relaxed">
+                    Our products are made from sustainable materials and printed in a renewable energy powered factory.
+                </p>
+                <p class="mb-6 text-[13px] leading-relaxed text-neutral-300">
+                    Our cart is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="flex h-7 w-11 items-center justify-center rounded-sm bg-white text-black font-menu text-[11px] font-bold tracking-tight italic">
+                        VISA
+                    </div>
+                    <div class="flex h-7 w-11 flex-col items-center justify-center rounded-sm bg-white text-black font-menu">
+                        <div class="flex items-center">
+                            <span class="h-3 w-3 rounded-full bg-black"></span>
+                            <span class="-ml-1.5 h-3 w-3 rounded-full bg-neutral-500/80"></span>
+                        </div>
+                        <span class="text-[6px] font-bold leading-none mt-0.5">mastercard</span>
+                    </div>
+                    <div class="flex h-7 w-11 flex-col items-center justify-center rounded-sm bg-white text-black font-menu text-[9px] font-bold leading-none">
+                        <span>AM</span>
+                        <span>EX</span>
+                    </div>
+                    <div class="flex h-7 w-11 items-center justify-center rounded-sm bg-white text-black font-menu text-[10px] font-bold italic">
+                        PayPal
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="mb-5 text-[16px] font-bold">Currency</h3>
+                <div class="flex items-center gap-5">
+                    <button type="button" data-currency="GBP" class="currency-btn border-b-2 border-white pb-1.5 text-[24px] leading-none text-white cursor-pointer">
+                        &pound;
+                    </button>
+                    <button type="button" data-currency="USD" class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        $
+                    </button>
+                    <button type="button" data-currency="EUR" class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        &euro;
+                    </button>
+                    <button type="button" data-currency="CAD" class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        $<span class="text-[11px] align-sub">C</span>
+                    </button>
+                    <button type="button" data-currency="AUD" class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        $<span class="text-[11px] align-sub">A</span>
+                    </button>
+                    <button type="button" data-currency="JPY" class="currency-btn border-b-2 border-transparent pb-1.5 text-[24px] leading-none text-neutral-300 hover:text-white cursor-pointer">
+                        &yen;
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-[#3b3b3b] text-white">
+            <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-7 px-4 py-5 text-[14px]">
+                <a href="#contact" class="hover:opacity-75">Contact</a>
+                <a href="#terms" class="hover:opacity-75">Terms</a>
+                <a href="#remill" class="hover:opacity-75">Remill</a>
+                <a href="#shipping" class="hover:opacity-75">Shipping</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto bg-black/50 p-4">
+        <div class="relative my-auto w-full max-w-[440px] bg-white p-5 shadow-2xl sm:p-6 md:grid md:max-w-[920px] md:grid-cols-[1.15fr_1fr] md:gap-8 md:p-8 lg:max-w-[980px]">
+            <button id="modal-close-btn" type="button" class="absolute top-3 right-3 z-10 flex h-8 w-8 items-center justify-center text-2xl leading-none text-neutral-700 hover:text-black cursor-pointer">&times;</button>
+
+            <div class="relative mb-5 aspect-square w-full bg-white md:mb-0">
+                <img id="modal-image" src="" alt="" class="h-full w-full object-contain">
+
+                <button id="modal-prev-btn" type="button" class="absolute top-1/2 left-0 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-700 shadow-sm hover:bg-neutral-50 cursor-pointer">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m15 18-6-6 6-6" />
+                    </svg>
+                </button>
+
+                <button id="modal-next-btn" type="button" class="absolute top-1/2 right-0 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-700 shadow-sm hover:bg-neutral-50 cursor-pointer">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m9 18 6-6-6-6" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="flex flex-col justify-between md:pt-4">
+                <div>
+                    <div class="mb-4 flex items-baseline justify-between gap-4 md:mb-5">
+                        <h2 id="modal-title" class="text-[16px] font-bold leading-snug text-neutral-900 sm:text-[18px]"></h2>
+                        <span id="modal-price" class="shrink-0 text-[16px] font-bold text-neutral-900 sm:text-[18px]"></span>
+                    </div>
+
+                    <div id="modal-color-section" class="mb-4 md:mb-5">
+                        <p class="mb-2.5 text-[13px] text-neutral-900">
+                            Colour: <strong id="modal-color-name" class="font-bold"></strong>
+                        </p>
+                        <div id="modal-colors" class="flex flex-wrap items-center gap-2.5"></div>
+                    </div>
+
+                    <div id="modal-size-section" class="mb-6">
+                        <div class="mb-2.5 flex items-center justify-between text-[13px]">
+                            <span class="text-neutral-900">Select size:</span>
+                            <span class="inline-flex items-center gap-1.5 text-neutral-700">
+                                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="10" rx="1" />
+                                    <line x1="6" y1="7" x2="6" y2="11" />
+                                    <line x1="10" y1="7" x2="10" y2="10" />
+                                    <line x1="14" y1="7" x2="14" y2="11" />
+                                    <line x1="18" y1="7" x2="18" y2="10" />
+                                </svg>
+                                <span>Size guide</span>
+                            </span>
+                        </div>
+                        <div id="modal-sizes" class="grid grid-cols-4 gap-2 sm:grid-cols-6"></div>
+                    </div>
+                </div>
+
+                <div class="flex items-stretch gap-2.5">
+                    <button id="modal-add-btn" type="button" class="flex-1 bg-[#22303e] py-3.5 text-center text-[14px] font-bold text-white hover:bg-[#1a2530] cursor-pointer">
+                        Add to Bag
+                    </button>
+                    <button id="modal-fav-btn" type="button" aria-label="Toggle favourite" class="flex w-12 shrink-0 items-center justify-center border border-neutral-300 bg-white text-neutral-700 hover:border-neutral-900 cursor-pointer">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19.5 12.572 12 20l-7.5-7.428A5 5 0 1 1 12 6.006a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="header.js"></script>
+    <script src="products.js"></script>
+    <script src="footer.js"></script>
+</body>
+
+</html>

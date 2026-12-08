@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@source "../index.htm";
+@source "../products.htm";
+@source "../detail.htm";
+@source "../search.htm";
+@source "../bag.htm";
+@source "../favourites.htm";
+@source "../header.js";
+@source "../main1.js";
+@source "../main2.js";
+@source "../main4.js";
+@source "../main6.js";
+@source "../main7.js";
+@source "../products.js";
+@source "../detail.js";
+@source "../search.js";
+@source "../bag.js";
+@source "../favourites.js";
+@source "../footer.js";
+
+@theme {
+  --font-sans: "Courier Prime", "Courier New", monospace;
+  --font-mono: "Courier Prime", "Courier New", monospace;
+  --font-menu: "Lato", Arial, sans-serif;
+}
